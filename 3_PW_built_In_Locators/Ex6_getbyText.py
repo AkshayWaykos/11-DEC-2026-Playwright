@@ -12,7 +12,6 @@ def test_getPlaceholderVal(page : Page):
 
 #Approach -2
     expect(page.get_by_text("List item 1")).to_be_visible()    #Full Text
-
     expect(page.get_by_text("List item 1")).to_be_visible()    #Partial Text
 
 

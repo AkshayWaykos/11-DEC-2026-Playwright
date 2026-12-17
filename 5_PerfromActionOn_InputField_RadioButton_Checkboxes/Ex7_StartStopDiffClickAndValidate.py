@@ -1,8 +1,5 @@
-
 import time
-
 from playwright.sync_api import Page,expect
-
 
 def test_button(page : Page):
     page.goto("https://testautomationpractice.blogspot.com/")

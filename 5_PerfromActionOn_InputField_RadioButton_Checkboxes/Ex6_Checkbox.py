@@ -8,9 +8,9 @@ def test_CheckBox(page : Page):
     time.sleep(2)
 
     sundayCheckBox=page.locator("input#sunday")
+
     expect(sundayCheckBox).to_be_visible()
     expect(sundayCheckBox).to_be_enabled()
-
     expect(sundayCheckBox).not_to_be_checked()
 
     sundayCheckBox.check()

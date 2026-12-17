@@ -23,7 +23,7 @@ def test_radioBtn(page : Page):
     femailBrn.click()
     expect(femailBrn).to_be_checked()
 
-#after not select femail ,male option deselect
+#after select femail ,male option deselect
     expect(maleBtn).not_to_be_checked()
 
     time.sleep(5)

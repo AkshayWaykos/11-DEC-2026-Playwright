@@ -1,7 +1,5 @@
 import time
-
 from playwright.sync_api import Page,expect
-
 
 def test_button(page : Page):
     page.goto("https://testautomationpractice.blogspot.com/")
@@ -16,5 +14,3 @@ def test_button(page : Page):
 
     expect(Start_Stop_Button).to_have_text("START")
     time.sleep(5)
-
-
