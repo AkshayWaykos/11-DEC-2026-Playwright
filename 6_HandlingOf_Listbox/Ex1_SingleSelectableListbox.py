@@ -27,7 +27,6 @@ def test_SelectThruValue(page: Page):
     colorName2=page.locator("select#colors").select_option("green")
     print(colorName2)
 
-
 # 1.3 Select option -> #Index
 def test_SelectThruIndex(page:Page):
     page.goto("https://testautomationpractice.blogspot.com/")
