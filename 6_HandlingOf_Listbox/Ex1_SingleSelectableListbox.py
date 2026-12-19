@@ -49,13 +49,13 @@ def test_CheckCountThruSelect(page : Page):
     allText=allOptions.all_text_contents()
 
     for eachText in allText:
-        print("County Name =" , eachText)
+        print("County Name =" , eachText.strip())
 
 
 #Note:- We don't any method to verify which options is selected in python/Java-PW
    # we have method in JS
    #why they have not provided this assertion - in pytest/TextNg we have seperate assertion
-   # In typeScript & JS we have assertion concept their (form chai library - we can do value based assertions)
+   # In TypeScript & JS we have assertion concept their (form chai library - we can do value based assertions)
 
 
 
