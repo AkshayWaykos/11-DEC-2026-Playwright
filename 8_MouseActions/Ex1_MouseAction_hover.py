@@ -1,5 +1,4 @@
 import time
-
 from playwright.sync_api import Page,expect
 
 def test_mouseHover(page:Page):
@@ -14,10 +13,8 @@ def test_mouseHover(page:Page):
 
    # 1: Identify mouse over element
    LOGIN=page.locator("//a[@title='Login']")
-
    LOGIN.hover()
 
    # Click on Orders link
    page.locator("(//span[text()='More'])[1]").click()
-
    time.sleep(5)
