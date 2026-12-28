@@ -7,7 +7,7 @@ def test_SelectCheckBoxExcept5(page : Page):
     CheckBox=page.locator("//table[@id='productTable']//input[@type='checkbox']")
     CheckBoxListObject=CheckBox.all()
 
-#Expect 2 all check box will checked
+#Expect 2 all check box will check
     checkBoxCount =1
     for eachCheckBox in CheckBoxListObject:
         if checkBoxCount !=2:

@@ -11,14 +11,14 @@ def test_switchToFrame(page:Page):
 
    # getText from outer frame
    outerText=outerFrame.locator("//p[text()='This is the outer frame (#outer-frame).']").inner_text()
-   print("Outer Text Msg = ",outerText)
+   print("Outer Text Msg = ", outerText)
 
    # Locate/switchTo inner frame
    innerFrame=outerFrame.frame_locator("iframe#inner-frame")
 
    # gettext from nested frame
    innerText=innerFrame.locator("//p[text()='This is the innermost frame (#inner-frame).']").inner_text()
-   print("Inner Text Msg = ",innerText)
+   print("Inner Text Msg = ", innerText)
 
    # Click button inside inner frame
    innerFrame.locator("//button[text()='Click me (nested-btn)']").click()
