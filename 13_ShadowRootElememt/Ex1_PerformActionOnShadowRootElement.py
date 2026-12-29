@@ -7,8 +7,8 @@ def test_tc1(page:Page):
    time.sleep(2)
 
    # Enter Input
-   page.locator("#shadow_host").locator("input[type='text']").fill("AKSHAY")
+   page.locator("#shadow_host").locator("//input[type='text']").fill("AKSHAY")
 
    # Click on checkbox
-   page.locator("#shadow_host").locator("input[type='checkbox']").check()
+   page.locator("#shadow_host").locator("//input[type='checkbox']").check()
    time.sleep(2)
